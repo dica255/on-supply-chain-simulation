@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pixi/venv/build stuff
+.pixi/
+pixi.lock
+
+# VS Code
+.vscode/
+
+# Outputs you don't want in version control (keep if you want)
+outputs/
