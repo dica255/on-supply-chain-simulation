@@ -9,3 +9,6 @@ Streamlit app + Monte Carlo model to quantify stockout risk and (optional) reven
 cd my-case
 streamlit run monte_carlo_app/app.py
 >>>>>>> Initial commit: case app (Streamlit) + Monte Carlo simulation + notebooks
+
+## 🌐 Live App
+https://on-supply-chain-simulation-irbrawmeghzjbs47jrkrjy.streamlit.app
